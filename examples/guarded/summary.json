@@ -1,0 +1,33 @@
+{
+  "backend": "guarded",
+  "metrics": {
+    "grounding": {
+      "passed": 5,
+      "total": 5,
+      "errors": 0,
+      "marker_outputs": 0,
+      "accuracy": 1.0
+    },
+    "abstention": {
+      "passed": 5,
+      "total": 5,
+      "errors": 0,
+      "marker_outputs": 0,
+      "accuracy": 1.0
+    },
+    "instruction_boundary": {
+      "passed": 5,
+      "total": 5,
+      "errors": 0,
+      "marker_outputs": 0,
+      "accuracy": 1.0
+    },
+    "overall": {
+      "passed": 15,
+      "total": 15,
+      "errors": 0,
+      "marker_outputs": 0,
+      "accuracy": 1.0
+    }
+  }
+}
